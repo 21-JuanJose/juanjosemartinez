@@ -1,81 +1,92 @@
-# Juan José Martínez Melgarejo – Técnico en Desarrollo de Aplicaciones Web (DAW)
+# 👋 ¡Hola! Soy Juan José Martínez Melgarejo
 
-## Sobre mí
-
-Soy estudiante de **Desarrollo de Aplicaciones Web (DAW)** apasionado por la programación y la creación de soluciones digitales.
-Me interesa especialmente el desarrollo web, el diseño de interfaces atractivas y la construcción de aplicaciones funcionales y eficientes.
-Actualmente continúo formándome en distintas tecnologías del sector para ampliar mis conocimientos y mejorar mis habilidades como desarrollador.
+### 💻 Estudiante de Desarrollo de Aplicaciones Web (DAW)
 
 ---
 
-## Habilidades Técnicas
+## 🚀 Sobre mí
 
-* **Lenguajes de Programación**
-
-  * HTML5
-  * CSS3
-  * JavaScript
-  * Java
-  * SQL
-
-* **Desarrollo Web**
-
-  * Diseño web responsive
-  * Maquetación con Flexbox y Grid
-  * Manipulación del DOM
-
-* **Bases de Datos**
-
-  * MySQL
-  * Diseño de bases de datos relacionales
-
-* **Herramientas**
-
-  * Git y GitHub
-  * Visual Studio Code
-  * IntelliJ IDEA / Eclipse
-
-* **Actualmente Aprendiendo**
-
-  * PHP
-  * Node.js
-  * Frameworks Frontend
+Soy estudiante de **Desarrollo de Aplicaciones Web (DAW)** con una gran pasión por la programación y la creación de soluciones digitales.
+Me interesa especialmente el desarrollo de aplicaciones web modernas, el diseño de interfaces intuitivas y la construcción de software eficiente y escalable.
+Actualmente continúo ampliando mis conocimientos en nuevas tecnologías para seguir creciendo como desarrollador.
 
 ---
 
-## Proyectos y Prácticas Realizadas
+## 🛠️ Tecnologías y Habilidades
 
-* Desarrollo de páginas web estáticas con **HTML y CSS**
-* Creación de formularios interactivos con **JavaScript**
-* Diseño de bases de datos relacionales en **MySQL**
-* Programación de aplicaciones básicas en **Java**
-* Gestión de versiones de proyectos con `git`
-* Desarrollo de interfaces web adaptables a dispositivos móviles
+### 💡 Lenguajes de Programación
+
+* HTML5
+* CSS3
+* JavaScript
+* Java
+* SQL
+
+### 🌐 Desarrollo Web
+
+* Diseño web responsive
+* Maquetación con **Flexbox** y **CSS Grid**
+* Manipulación del DOM
+* Creación de interfaces dinámicas
+
+### 🗄️ Bases de Datos
+
+* MySQL
+* Diseño de bases de datos relacionales
+* Consultas SQL básicas y avanzadas
+
+### ⚙️ Herramientas
+
+* Git & GitHub
+* Visual Studio Code
+* IntelliJ IDEA / Eclipse
 
 ---
 
-## Ejemplo de Código
+## 📚 Proyectos y Prácticas Realizadas
 
-```bash id="5f1x9a"
+* 🌍 Desarrollo de páginas web estáticas con **HTML y CSS**
+* 🧩 Creación de formularios interactivos con **JavaScript**
+* 🗃️ Diseño e implementación de bases de datos en **MySQL**
+* ☕ Desarrollo de aplicaciones básicas en **Java**
+* 📱 Creación de diseños web adaptables a dispositivos móviles
+* 🔄 Gestión de versiones de proyectos con `git`
+
+---
+
+## 💻 Ejemplo de Código
+
+```bash id="3a9p0v"
 git add .
-git commit -m "Actualización del proyecto web"
+git commit -m "Nueva actualización del proyecto web"
 git push origin main
 ```
 
 ---
 
-## Objetivo Profesional
+## 🎯 Objetivo Profesional
 
-Mi objetivo es desarrollarme como **desarrollador web full stack**, participando en proyectos innovadores dentro del sector tecnológico y especializándome en el desarrollo de aplicaciones modernas, escalables y orientadas a la experiencia de usuario.
-
----
-
-## Contacto
-
-* **Email:** [jm0408113@gmail.com)
-* **GitHub:** github.com/juanjosemartinez
-* **LinkedIn:** linkedin.com/in/juanjosemartinez
+Mi meta es desarrollarme como **Desarrollador Web Full Stack**, participando en proyectos innovadores dentro del sector tecnológico y especializándome en el desarrollo de aplicaciones modernas, seguras y centradas en la experiencia del usuario.
 
 ---
 
-> *"El código es la herramienta con la que convertimos ideas en realidad digital."*
+## 📈 Actualmente Aprendiendo
+
+* PHP
+* Node.js
+* Frameworks Frontend
+* Desarrollo Backend avanzado
+
+---
+
+## 📫 Contacto
+
+* 📧 **Email:** [juanjosemartinez@example.com](mailto:juanjosemartinez@example.com)
+* 💼 **LinkedIn:** linkedin.com/in/juanjosemartinez
+* 🐙 **GitHub:** github.com/juanjosemartinez
+
+---
+
+## ✨ Filosofía Personal
+
+> *"Cada línea de código es una oportunidad para crear algo útil, eficiente e innovador."*
